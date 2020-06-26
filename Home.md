@@ -3,7 +3,8 @@ In this project, I'm making a weather app using a salesforce community and exter
 
 ***
 
-[ERD](https://github.com/jhooper9/Project2/wiki/Entity-Relationship-Diagram)</br>
+[ERD](https://github.com/jhooper9/Project2/wiki/Entity-Relationship-Diagram)
+
 [Wireframe](https://github.com/jhooper9/Project2/wiki/Wireframe)
 
 ***
